@@ -29,4 +29,4 @@ This project uses an object-oriented approach with the `BreastCancerClassifier` 
 * While SVM performed best here, its performance is highly dependent on proper feature scaling.
 
 ## Generative AI Disclosure
-All use of generative AI (Gemini) for code troubleshooting and documentation drafting is documented in the chat log file included in this repository.
+All use of generative AI (Gemini) for code troubleshooting and documentation drafting is documented in the chat log link included in this repository here: https://gemini.google.com/share/82f02a350434
